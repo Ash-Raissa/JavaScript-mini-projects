@@ -38,3 +38,5 @@ Each project focuses on a specific functionality and provides practical experien
 ## Project Status
 
 Developed as a collection of individual practice projects to strengthen JavaScript skills and gain practical experience in frontend web development.
+
+<!-- README documentation update -->
